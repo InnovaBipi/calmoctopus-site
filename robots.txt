@@ -1,3 +1,4 @@
-# Web en preparación: PUBLIC_SITE_LIVE no es "true".
 User-agent: *
-Disallow: /
+Allow: /
+
+Sitemap: https://calmoctopus.com/sitemap-index.xml
