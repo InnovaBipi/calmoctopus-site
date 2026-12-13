@@ -1,0 +1,29 @@
+# CalmOctopus
+
+> Tras un Discovery de cuatro semanas, nuestros ingenieros de procesos trabajan un año con tu equipo en el cerebro de tu empresa y sus apps. Ocho brazos. Un cerebro.
+
+CalmOctopus trabaja con empresas de 50 a 999 personas en España. Empieza con un Discovery de cuatro semanas (procesos, datos, sistemas y riesgo) y sigue con un programa anual en el que nuestros ingenieros de procesos construyen el cerebro de la empresa y sus apps. Reglas: la IA prepara y una persona aprueba; las cifras salen de reglas fijas y cada número enlaza a su documento fuente; leemos de tus sistemas sin moverlos.
+
+## Páginas principales
+
+- [CalmOctopus | Modelo de datos común para tu empresa](https://calmoctopus.com/): Tras un Discovery de cuatro semanas, nuestros ingenieros de procesos trabajan un año con tu equipo en el cerebro de tu empresa y sus apps.
+- [Las tres fases de la plataforma | CalmOctopus](https://calmoctopus.com/plataforma/): Discovery de cuatro semanas, cerebro de tu empresa y apps para cada área. Qué hace cada fase y en qué estado está cada pieza de la plataforma.
+- [Cómo trabajamos, paso a paso | CalmOctopus](https://calmoctopus.com/como-trabajamos/): Discovery de cuatro semanas, programa anual con nuestros ingenieros de procesos dentro de tu empresa y afinado continuo. Qué recibes en cada paso.
+- [Sectores con los que empezamos | CalmOctopus](https://calmoctopus.com/sectores/): Empezamos por transporte y almacenamiento, servicios administrativos y auxiliares, y servicios profesionales y técnicos. Y tenemos una propuesta para fondos.
+- [Seguridad y datos | CalmOctopus](https://calmoctopus.com/seguridad-y-datos/): Qué hará CalmOctopus con tus datos: acceso de solo lectura, los permisos que ya tiene cada persona y un registro de cada consulta. En fase de diseño.
+- [Nosotros, quién hay detrás de CalmOctopus](https://calmoctopus.com/nosotros/): Alfons Marquès es el fundador de CalmOctopus. Trabajamos con empresas de 50 a 999 personas en España. El primer paso es un Discovery de cuatro semanas.
+- [Planifica tu Discovery | Contacto | CalmOctopus](https://calmoctopus.com/contacto/): Cuéntanos qué proceso le cuesta más horas a tu equipo y vemos contigo si tiene sentido un Discovery de cuatro semanas. Te respondemos por correo.
+
+## Blog
+
+- [Blog](https://calmoctopus.com/blog/): todos los artículos. RSS: https://calmoctopus.com/blog/rss.xml
+
+## Blog en otros idiomas
+
+Los artículos están traducidos al catalán, inglés, francés, alemán e italiano (cada uno enlaza a sus traducciones con hreflang).
+
+- [Català](https://calmoctopus.com/ca/blog/): 0 artículos. RSS: https://calmoctopus.com/ca/blog/rss.xml
+- [English](https://calmoctopus.com/en/blog/): 0 artículos. RSS: https://calmoctopus.com/en/blog/rss.xml
+- [Français](https://calmoctopus.com/fr/blog/): 0 artículos. RSS: https://calmoctopus.com/fr/blog/rss.xml
+- [Deutsch](https://calmoctopus.com/de/blog/): 0 artículos. RSS: https://calmoctopus.com/de/blog/rss.xml
+- [Italiano](https://calmoctopus.com/it/blog/): 0 artículos. RSS: https://calmoctopus.com/it/blog/rss.xml

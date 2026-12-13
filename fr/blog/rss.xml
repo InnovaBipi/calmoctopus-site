@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>CalmOctopus · Blog</title>
+    <link>https://calmoctopus.com/fr/blog/</link>
+    <atom:link href="https://calmoctopus.com/fr/blog/rss.xml" rel="self" type="application/rss+xml" />
+    <description>Processus, données et IA pour les entreprises de 50 à 999 salariés.</description>
+    <language>fr-FR</language>
+
+  </channel>
+</rss>
