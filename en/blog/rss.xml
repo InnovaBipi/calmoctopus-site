@@ -6,6 +6,59 @@
     <atom:link href="https://calmoctopus.com/en/blog/rss.xml" rel="self" type="application/rss+xml" />
     <description>Processes, data and AI for companies with 50 to 999 employees.</description>
     <language>en-GB</language>
-
+    <item>
+      <title>Business process automation: a phased method</title>
+      <link>https://calmoctopus.com/en/blog/business-process-automation-mid-sized-companies/</link>
+      <guid isPermaLink="true">https://calmoctopus.com/en/blog/business-process-automation-mid-sized-companies/</guid>
+      <pubDate>Mon, 14 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Business process automation in a company of 50 to 999 people: how to choose the first process, measure it and grow without migrating your ERP.</description>
+      <category>Processes and automation</category>
+      <enclosure url="https://calmoctopus.com/blog/og/en/automatizacion-procesos-negocio-empresa-mediana.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Enterprise knowledge graph: what it is and where to start</title>
+      <link>https://calmoctopus.com/en/blog/enterprise-knowledge-graph/</link>
+      <guid isPermaLink="true">https://calmoctopus.com/en/blog/enterprise-knowledge-graph/</guid>
+      <pubDate>Mon, 14 Dec 2026 07:00:00 GMT</pubDate>
+      <description>What an enterprise knowledge graph is, how it links a mid-sized company's Excel, ERP, email and PDFs without migrating systems, and where to start.</description>
+      <category>Company brain</category>
+      <enclosure url="https://calmoctopus.com/blog/og/en/knowledge-graph-para-empresas.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Human in the loop: AI prepares, a person approves</title>
+      <link>https://calmoctopus.com/en/blog/human-in-the-loop-ai-prepares-person-approves/</link>
+      <guid isPermaLink="true">https://calmoctopus.com/en/blog/human-in-the-loop-ai-prepares-person-approves/</guid>
+      <pubDate>Mon, 14 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Human in the loop explained for leadership: what AI prepares, what a person signs off, what is never automated, and what the EU AI Act and the GDPR require.</description>
+      <category>Applied AI</category>
+      <enclosure url="https://calmoctopus.com/blog/og/en/human-in-the-loop-la-ia-prepara-una-persona-aprueba.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Private equity quarterly reporting: a guide for managers</title>
+      <link>https://calmoctopus.com/en/blog/private-equity-quarterly-reporting/</link>
+      <guid isPermaLink="true">https://calmoctopus.com/en/blog/private-equity-quarterly-reporting/</guid>
+      <pubDate>Mon, 14 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Private equity quarterly reporting: what Spanish law requires, what ILPA and IPEV expect, and how to get from each portfolio company pack to the investor letter.</description>
+      <category>Finance and reporting</category>
+      <enclosure url="https://calmoctopus.com/blog/og/en/reporting-trimestral-capital-privado.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Shift scheduling software: how to choose it for your rules</title>
+      <link>https://calmoctopus.com/en/blog/shift-scheduling-software-how-to-choose/</link>
+      <guid isPermaLink="true">https://calmoctopus.com/en/blog/shift-scheduling-software-how-to-choose/</guid>
+      <pubDate>Mon, 14 Dec 2026 07:00:00 GMT</pubDate>
+      <description>How to choose shift scheduling software when you have a collective agreement and local deals: rules, legal minimums, vendor questions and a test on your data.</description>
+      <category>Shifts and operations</category>
+      <enclosure url="https://calmoctopus.com/blog/og/en/software-gestion-turnos-como-elegir.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Single source of truth: enter each figure only once</title>
+      <link>https://calmoctopus.com/en/blog/single-source-of-truth-enter-each-figure-once/</link>
+      <guid isPermaLink="true">https://calmoctopus.com/en/blog/single-source-of-truth-enter-each-figure-once/</guid>
+      <pubDate>Mon, 14 Dec 2026 07:00:00 GMT</pubDate>
+      <description>What a single source of truth means as an operating rule: each figure is entered once, carried through and linked to its document. A guide for management.</description>
+      <category>Reliable data</category>
+      <enclosure url="https://calmoctopus.com/blog/og/en/single-source-of-truth-introduce-cada-cifra-una-vez.jpg" type="image/jpeg" length="0" />
+    </item>
   </channel>
 </rss>

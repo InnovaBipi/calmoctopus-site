@@ -6,6 +6,59 @@
     <atom:link href="https://calmoctopus.com/de/blog/rss.xml" rel="self" type="application/rss+xml" />
     <description>Prozesse, Daten und KI für Unternehmen mit 50 bis 999 Beschäftigten.</description>
     <language>de-DE</language>
-
+    <item>
+      <title>Geschäftsprozessautomatisierung: Methode in vier Phasen</title>
+      <link>https://calmoctopus.com/de/blog/geschaeftsprozessautomatisierung-mittelstand/</link>
+      <guid isPermaLink="true">https://calmoctopus.com/de/blog/geschaeftsprozessautomatisierung-mittelstand/</guid>
+      <pubDate>Mon, 14 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Geschäftsprozessautomatisierung in Unternehmen mit 50 bis 999 Beschäftigten: den ersten Prozess wählen, messen und wachsen, ohne Ihr ERP zu migrieren.</description>
+      <category>Prozesse und Automatisierung</category>
+      <enclosure url="https://calmoctopus.com/blog/og/de/automatizacion-procesos-negocio-empresa-mediana.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Human in the Loop: Die KI bereitet vor, ein Mensch gibt frei</title>
+      <link>https://calmoctopus.com/de/blog/human-in-the-loop-ki-mensch-freigabe/</link>
+      <guid isPermaLink="true">https://calmoctopus.com/de/blog/human-in-the-loop-ki-mensch-freigabe/</guid>
+      <pubDate>Mon, 14 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Human in the Loop für die Geschäftsführung: was die KI vorbereitet, was ein Mensch freigibt, was nie automatisiert wird und was KI-Verordnung und DSGVO verlangen.</description>
+      <category>Angewandte KI</category>
+      <enclosure url="https://calmoctopus.com/blog/og/de/human-in-the-loop-la-ia-prepara-una-persona-aprueba.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Knowledge Graph im Unternehmen: was er ist, wie Sie starten</title>
+      <link>https://calmoctopus.com/de/blog/knowledge-graph-fuer-unternehmen/</link>
+      <guid isPermaLink="true">https://calmoctopus.com/de/blog/knowledge-graph-fuer-unternehmen/</guid>
+      <pubDate>Mon, 14 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Was ein Knowledge Graph ist, wie er Excel, ERP, E-Mail und PDF eines mittelständischen Unternehmens ohne Systemmigration verbindet und wo Sie anfangen.</description>
+      <category>Unternehmensgehirn</category>
+      <enclosure url="https://calmoctopus.com/blog/og/de/knowledge-graph-para-empresas.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Private-Equity-Quartalsreporting: Leitfaden für Fondsmanager</title>
+      <link>https://calmoctopus.com/de/blog/quartalsreporting-private-equity/</link>
+      <guid isPermaLink="true">https://calmoctopus.com/de/blog/quartalsreporting-private-equity/</guid>
+      <pubDate>Mon, 14 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Private-Equity-Quartalsreporting: was das spanische Recht verlangt, was ILPA und IPEV vorsehen und wie aus den Paketen der Beteiligungen der Investorenbrief wird.</description>
+      <category>Finanzen und Reporting</category>
+      <enclosure url="https://calmoctopus.com/blog/og/de/reporting-trimestral-capital-privado.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Schichtplanungssoftware auswählen: Tarifvertrag zuerst</title>
+      <link>https://calmoctopus.com/de/blog/schichtplanungssoftware-richtig-auswaehlen/</link>
+      <guid isPermaLink="true">https://calmoctopus.com/de/blog/schichtplanungssoftware-richtig-auswaehlen/</guid>
+      <pubDate>Mon, 14 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Wie Sie eine Schichtplanungssoftware auswählen, wenn Tarifvertrag und eigene Vereinbarungen gelten: Regeln, gesetzliche Mindeststandards, Anbieterfragen, Test.</description>
+      <category>Schichten und Betrieb</category>
+      <enclosure url="https://calmoctopus.com/blog/og/de/software-gestion-turnos-como-elegir.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Single Source of Truth: jede Zahl nur einmal erfassen</title>
+      <link>https://calmoctopus.com/de/blog/single-source-of-truth-jede-zahl-einmal-erfassen/</link>
+      <guid isPermaLink="true">https://calmoctopus.com/de/blog/single-source-of-truth-jede-zahl-einmal-erfassen/</guid>
+      <pubDate>Mon, 14 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Single Source of Truth als Arbeitsregel: Jede Zahl wird einmal erfasst, weitergereicht und mit ihrem Beleg verknüpft. Ein Leitfaden für die Geschäftsführung.</description>
+      <category>Verlässliche Daten</category>
+      <enclosure url="https://calmoctopus.com/blog/og/de/single-source-of-truth-introduce-cada-cifra-una-vez.jpg" type="image/jpeg" length="0" />
+    </item>
   </channel>
 </rss>

@@ -6,6 +6,59 @@
     <atom:link href="https://calmoctopus.com/fr/blog/rss.xml" rel="self" type="application/rss+xml" />
     <description>Processus, données et IA pour les entreprises de 50 à 999 salariés.</description>
     <language>fr-FR</language>
-
+    <item>
+      <title>Automatisation des processus métier : la méthode par étapes</title>
+      <link>https://calmoctopus.com/fr/blog/automatisation-processus-metier-entreprise-moyenne/</link>
+      <guid isPermaLink="true">https://calmoctopus.com/fr/blog/automatisation-processus-metier-entreprise-moyenne/</guid>
+      <pubDate>Mon, 14 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Automatisation des processus métier dans une entreprise de 50 à 999 salariés : choisir le premier processus, le mesurer et grandir sans migrer votre ERP.</description>
+      <category>Processus et automatisation</category>
+      <enclosure url="https://calmoctopus.com/blog/og/fr/automatizacion-procesos-negocio-empresa-mediana.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Graphe de connaissances en entreprise : par où commencer</title>
+      <link>https://calmoctopus.com/fr/blog/graphe-de-connaissances-entreprise/</link>
+      <guid isPermaLink="true">https://calmoctopus.com/fr/blog/graphe-de-connaissances-entreprise/</guid>
+      <pubDate>Mon, 14 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Ce qu'est un graphe de connaissances, comment il relie Excel, ERP, e-mails et PDF d'une entreprise de taille moyenne sans migrer de système, et par où commencer.</description>
+      <category>Cerveau d'entreprise</category>
+      <enclosure url="https://calmoctopus.com/blog/og/fr/knowledge-graph-para-empresas.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Human in the loop : l'IA prépare, un humain valide</title>
+      <link>https://calmoctopus.com/fr/blog/human-in-the-loop-ia-prepare-humain-valide/</link>
+      <guid isPermaLink="true">https://calmoctopus.com/fr/blog/human-in-the-loop-ia-prepare-humain-valide/</guid>
+      <pubDate>Mon, 14 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Le human in the loop expliqué aux dirigeants : ce que prépare l'IA, ce que valide un humain, ce qui ne s'automatise pas et ce qu'exigent l'AI Act et le RGPD.</description>
+      <category>IA appliquée</category>
+      <enclosure url="https://calmoctopus.com/blog/og/fr/human-in-the-loop-la-ia-prepara-una-persona-aprueba.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Logiciel de gestion des plannings : bien le choisir</title>
+      <link>https://calmoctopus.com/fr/blog/logiciel-gestion-plannings-comment-choisir/</link>
+      <guid isPermaLink="true">https://calmoctopus.com/fr/blog/logiciel-gestion-plannings-comment-choisir/</guid>
+      <pubDate>Mon, 14 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Comment choisir un logiciel de gestion des plannings avec convention collective et accords internes : règles, minima légaux, questions et test sur vos données.</description>
+      <category>Plannings et opérations</category>
+      <enclosure url="https://calmoctopus.com/blog/og/fr/software-gestion-turnos-como-elegir.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Reporting trimestriel en capital-investissement : le guide</title>
+      <link>https://calmoctopus.com/fr/blog/reporting-trimestriel-capital-investissement/</link>
+      <guid isPermaLink="true">https://calmoctopus.com/fr/blog/reporting-trimestriel-capital-investissement/</guid>
+      <pubDate>Mon, 14 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Reporting trimestriel en capital-investissement : ce qu'exige la loi espagnole, ce que demandent ILPA et l'IPEV, et comment passer des packs à la lettre aux LP.</description>
+      <category>Finance et reporting</category>
+      <enclosure url="https://calmoctopus.com/blog/og/fr/reporting-trimestral-capital-privado.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Source unique de vérité : saisir chaque chiffre une fois</title>
+      <link>https://calmoctopus.com/fr/blog/source-unique-de-verite-saisir-chaque-chiffre-une-fois/</link>
+      <guid isPermaLink="true">https://calmoctopus.com/fr/blog/source-unique-de-verite-saisir-chaque-chiffre-une-fois/</guid>
+      <pubDate>Mon, 14 Dec 2026 07:00:00 GMT</pubDate>
+      <description>La source unique de vérité vue comme une règle de travail : chaque chiffre est saisi une fois, repris et relié à son document. Guide pour la direction.</description>
+      <category>Données fiables</category>
+      <enclosure url="https://calmoctopus.com/blog/og/fr/single-source-of-truth-introduce-cada-cifra-una-vez.jpg" type="image/jpeg" length="0" />
+    </item>
   </channel>
 </rss>

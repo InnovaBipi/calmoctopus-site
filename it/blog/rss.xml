@@ -6,6 +6,59 @@
     <atom:link href="https://calmoctopus.com/it/blog/rss.xml" rel="self" type="application/rss+xml" />
     <description>Processi, dati e IA per aziende da 50 a 999 persone.</description>
     <language>it-IT</language>
-
+    <item>
+      <title>Automazione dei processi aziendali: un metodo per fasi</title>
+      <link>https://calmoctopus.com/it/blog/automazione-processi-aziendali-media-impresa/</link>
+      <guid isPermaLink="true">https://calmoctopus.com/it/blog/automazione-processi-aziendali-media-impresa/</guid>
+      <pubDate>Mon, 14 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Automazione dei processi aziendali in un'impresa da 50 a 999 persone: come scegliere il primo processo, misurarlo e crescere senza migrare l'ERP.</description>
+      <category>Processi e automazione</category>
+      <enclosure url="https://calmoctopus.com/blog/og/it/automatizacion-procesos-negocio-empresa-mediana.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Human in the loop: l'IA prepara, una persona approva</title>
+      <link>https://calmoctopus.com/it/blog/human-in-the-loop-ia-prepara-persona-approva/</link>
+      <guid isPermaLink="true">https://calmoctopus.com/it/blog/human-in-the-loop-ia-prepara-persona-approva/</guid>
+      <pubDate>Mon, 14 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Human in the loop spiegato al management: cosa prepara l'IA, cosa approva una persona, cosa non si automatizza e cosa chiedono l'AI Act e il GDPR.</description>
+      <category>IA applicata</category>
+      <enclosure url="https://calmoctopus.com/blog/og/it/human-in-the-loop-la-ia-prepara-una-persona-aprueba.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Knowledge graph per le aziende: cos'è e da dove iniziare</title>
+      <link>https://calmoctopus.com/it/blog/knowledge-graph-per-aziende/</link>
+      <guid isPermaLink="true">https://calmoctopus.com/it/blog/knowledge-graph-per-aziende/</guid>
+      <pubDate>Mon, 14 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Cos'è un knowledge graph, come collega Excel, ERP, posta e PDF di un'azienda di medie dimensioni senza migrare i sistemi, e da dove iniziare.</description>
+      <category>Cervello aziendale</category>
+      <enclosure url="https://calmoctopus.com/blog/og/it/knowledge-graph-para-empresas.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Reporting trimestrale private equity: guida per i gestori</title>
+      <link>https://calmoctopus.com/it/blog/reporting-trimestrale-private-equity/</link>
+      <guid isPermaLink="true">https://calmoctopus.com/it/blog/reporting-trimestrale-private-equity/</guid>
+      <pubDate>Mon, 14 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Reporting trimestrale private equity: cosa impone la legge in Spagna, cosa chiedono ILPA e IPEV e come passare dal pack della partecipata alla lettera.</description>
+      <category>Finanza e reporting</category>
+      <enclosure url="https://calmoctopus.com/blog/og/it/reporting-trimestral-capital-privado.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Single source of truth: inserisci ogni cifra una sola volta</title>
+      <link>https://calmoctopus.com/it/blog/single-source-of-truth-ogni-dato-una-volta/</link>
+      <guid isPermaLink="true">https://calmoctopus.com/it/blog/single-source-of-truth-ogni-dato-una-volta/</guid>
+      <pubDate>Mon, 14 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Cos'è una single source of truth spiegata come regola operativa: ogni cifra si inserisce una volta, si propaga e rimanda al suo documento. Guida per la direzione.</description>
+      <category>Dati affidabili</category>
+      <enclosure url="https://calmoctopus.com/blog/og/it/single-source-of-truth-introduce-cada-cifra-una-vez.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Software gestione turni: come sceglierlo con le tue regole</title>
+      <link>https://calmoctopus.com/it/blog/software-gestione-turni-come-sceglierlo/</link>
+      <guid isPermaLink="true">https://calmoctopus.com/it/blog/software-gestione-turni-come-sceglierlo/</guid>
+      <pubDate>Mon, 14 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Come scegliere un software gestione turni se hai un contratto collettivo e accordi interni: regole, minimi di legge, domande al fornitore e prova con i tuoi dati.</description>
+      <category>Turni e operazioni</category>
+      <enclosure url="https://calmoctopus.com/blog/og/it/software-gestion-turnos-como-elegir.jpg" type="image/jpeg" length="0" />
+    </item>
   </channel>
 </rss>

@@ -6,6 +6,59 @@
     <atom:link href="https://calmoctopus.com/ca/blog/rss.xml" rel="self" type="application/rss+xml" />
     <description>Processos, dades i IA per a empreses de 50 a 999 persones.</description>
     <language>ca-ES</language>
-
+    <item>
+      <title>Automatització de processos de negoci: mètode per fases</title>
+      <link>https://calmoctopus.com/ca/blog/automatitzacio-processos-negoci-empresa-mitjana/</link>
+      <guid isPermaLink="true">https://calmoctopus.com/ca/blog/automatitzacio-processos-negoci-empresa-mitjana/</guid>
+      <pubDate>Mon, 14 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Automatització de processos de negoci en una empresa de 50 a 999 persones: com triar el primer procés, mesurar-lo i créixer sense migrar el teu ERP.</description>
+      <category>Processos i automatització</category>
+      <enclosure url="https://calmoctopus.com/blog/og/ca/automatizacion-procesos-negocio-empresa-mediana.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Font única de veritat: introdueix cada xifra un sol cop</title>
+      <link>https://calmoctopus.com/ca/blog/font-unica-de-veritat-cada-xifra-un-cop/</link>
+      <guid isPermaLink="true">https://calmoctopus.com/ca/blog/font-unica-de-veritat-cada-xifra-un-cop/</guid>
+      <pubDate>Mon, 14 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Què és una font única de veritat (single source of truth) com a regla operativa: cada xifra s'introdueix un cop, s'arrossega i enllaça al seu document.</description>
+      <category>Dades fiables</category>
+      <enclosure url="https://calmoctopus.com/blog/og/ca/single-source-of-truth-introduce-cada-cifra-una-vez.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Human in the loop: la IA prepara i una persona aprova</title>
+      <link>https://calmoctopus.com/ca/blog/human-in-the-loop-ia-prepara-persona-aprova/</link>
+      <guid isPermaLink="true">https://calmoctopus.com/ca/blog/human-in-the-loop-ia-prepara-persona-aprova/</guid>
+      <pubDate>Mon, 14 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Human in the loop explicat per a la direcció: què prepara la IA, què aprova una persona, què no s'automatitza i què demanen el Reglament d'IA i el RGPD.</description>
+      <category>IA aplicada</category>
+      <enclosure url="https://calmoctopus.com/blog/og/ca/human-in-the-loop-la-ia-prepara-una-persona-aprueba.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Knowledge graph per a empreses: què és i per on començar</title>
+      <link>https://calmoctopus.com/ca/blog/knowledge-graph-per-a-empreses/</link>
+      <guid isPermaLink="true">https://calmoctopus.com/ca/blog/knowledge-graph-per-a-empreses/</guid>
+      <pubDate>Mon, 14 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Què és un knowledge graph, com uneix l'Excel, l'ERP, el correu i els PDF d'una empresa mitjana sense migrar sistemes, i per on començar.</description>
+      <category>Cervell d'empresa</category>
+      <enclosure url="https://calmoctopus.com/blog/og/ca/knowledge-graph-para-empresas.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Reporting trimestral en capital privat: guia per a gestores</title>
+      <link>https://calmoctopus.com/ca/blog/reporting-trimestral-capital-privat/</link>
+      <guid isPermaLink="true">https://calmoctopus.com/ca/blog/reporting-trimestral-capital-privat/</guid>
+      <pubDate>Mon, 14 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Reporting trimestral en capital privat: què exigeix la llei a Espanya, què demanen ILPA i IPEV i com passar del pack de cada participada a la carta a l'inversor.</description>
+      <category>Finances i reporting</category>
+      <enclosure url="https://calmoctopus.com/blog/og/ca/reporting-trimestral-capital-privado.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Software de gestió de torns: com triar-lo amb el teu conveni</title>
+      <link>https://calmoctopus.com/ca/blog/software-gestio-torns-com-triar/</link>
+      <guid isPermaLink="true">https://calmoctopus.com/ca/blog/software-gestio-torns-com-triar/</guid>
+      <pubDate>Mon, 14 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Com triar software de gestió de torns si tens conveni i acords propis: regles, mínims legals, preguntes al proveïdor i prova amb les teves dades.</description>
+      <category>Torns i operacions</category>
+      <enclosure url="https://calmoctopus.com/blog/og/ca/software-gestion-turnos-como-elegir.jpg" type="image/jpeg" length="0" />
+    </item>
   </channel>
 </rss>
