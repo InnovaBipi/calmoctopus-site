@@ -7,6 +7,24 @@
     <description>Processi, dati e IA per aziende da 50 a 999 persone.</description>
     <language>it-IT</language>
     <item>
+      <title>Data governance nelle aziende da 50 a 999 persone: guida</title>
+      <link>https://calmoctopus.com/it/blog/data-governance-medie-imprese/</link>
+      <guid isPermaLink="true">https://calmoctopus.com/it/blog/data-governance-medie-imprese/</guid>
+      <pubDate>Wed, 16 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Data governance per le medie imprese senza comitato né ufficio dati: chi decide ogni cifra, quale regola la calcola e quale documento la sostiene.</description>
+      <category>Dati affidabili</category>
+      <enclosure url="https://calmoctopus.com/blog/og/it/gobierno-del-dato-empresas-medianas.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Retrieval augmented generation (RAG): guida per le aziende</title>
+      <link>https://calmoctopus.com/it/blog/retrieval-augmented-generation-aziende/</link>
+      <guid isPermaLink="true">https://calmoctopus.com/it/blog/retrieval-augmented-generation-aziende/</guid>
+      <pubDate>Tue, 15 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Cos'è la retrieval augmented generation, a quali domande sui tuoi documenti risponde, quali rischi comporta e come valutarla prima di aprirla al personale.</description>
+      <category>Cervello aziendale</category>
+      <enclosure url="https://calmoctopus.com/blog/og/it/rag-para-empresas.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
       <title>Automazione dei processi aziendali: un metodo per fasi</title>
       <link>https://calmoctopus.com/it/blog/automazione-processi-aziendali-media-impresa/</link>
       <guid isPermaLink="true">https://calmoctopus.com/it/blog/automazione-processi-aziendali-media-impresa/</guid>

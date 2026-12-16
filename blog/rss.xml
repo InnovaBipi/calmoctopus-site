@@ -7,6 +7,24 @@
     <description>Procesos, datos e IA para empresas de 50 a 999 personas.</description>
     <language>es-ES</language>
     <item>
+      <title>Gobierno del dato en empresas de 50 a 999 personas: guía</title>
+      <link>https://calmoctopus.com/blog/gobierno-del-dato-empresas-medianas/</link>
+      <guid isPermaLink="true">https://calmoctopus.com/blog/gobierno-del-dato-empresas-medianas/</guid>
+      <pubDate>Wed, 16 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Gobierno del dato para empresas medianas sin comité ni oficina del dato: quién decide cada cifra, qué regla la calcula y qué documento la respalda.</description>
+      <category>Datos fiables</category>
+      <enclosure url="https://calmoctopus.com/blog/og/gobierno-del-dato-empresas-medianas.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>RAG (retrieval augmented generation): guía para empresas</title>
+      <link>https://calmoctopus.com/blog/rag-para-empresas/</link>
+      <guid isPermaLink="true">https://calmoctopus.com/blog/rag-para-empresas/</guid>
+      <pubDate>Tue, 15 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Qué es la retrieval augmented generation, qué preguntas resuelve sobre tus documentos, sus riesgos y cómo evaluarla antes de abrirla a la plantilla.</description>
+      <category>Cerebro de empresa</category>
+      <enclosure url="https://calmoctopus.com/blog/og/rag-para-empresas.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
       <title>Automatización de procesos de negocio: método por fases</title>
       <link>https://calmoctopus.com/blog/automatizacion-procesos-negocio-empresa-mediana/</link>
       <guid isPermaLink="true">https://calmoctopus.com/blog/automatizacion-procesos-negocio-empresa-mediana/</guid>

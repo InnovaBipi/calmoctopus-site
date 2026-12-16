@@ -7,6 +7,24 @@
     <description>Prozesse, Daten und KI für Unternehmen mit 50 bis 999 Beschäftigten.</description>
     <language>de-DE</language>
     <item>
+      <title>Data Governance im Mittelstand: ein Leitfaden ohne Datenbüro</title>
+      <link>https://calmoctopus.com/de/blog/data-governance-im-mittelstand/</link>
+      <guid isPermaLink="true">https://calmoctopus.com/de/blog/data-governance-im-mittelstand/</guid>
+      <pubDate>Wed, 16 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Data Governance für mittelständische Unternehmen ohne Gremium und Datenbüro: wer jede Zahl festlegt, welche Regel sie berechnet und welcher Beleg sie stützt.</description>
+      <category>Verlässliche Daten</category>
+      <enclosure url="https://calmoctopus.com/blog/og/de/gobierno-del-dato-empresas-medianas.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Retrieval Augmented Generation (RAG): Leitfaden für Firmen</title>
+      <link>https://calmoctopus.com/de/blog/retrieval-augmented-generation-fuer-unternehmen/</link>
+      <guid isPermaLink="true">https://calmoctopus.com/de/blog/retrieval-augmented-generation-fuer-unternehmen/</guid>
+      <pubDate>Tue, 15 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Was Retrieval Augmented Generation ist, welche Fragen zu Ihren Dokumenten sie beantwortet, welche Risiken sie hat und wie Sie sie vor dem Rollout prüfen.</description>
+      <category>Unternehmensgehirn</category>
+      <enclosure url="https://calmoctopus.com/blog/og/de/rag-para-empresas.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
       <title>Geschäftsprozessautomatisierung: Methode in vier Phasen</title>
       <link>https://calmoctopus.com/de/blog/geschaeftsprozessautomatisierung-mittelstand/</link>
       <guid isPermaLink="true">https://calmoctopus.com/de/blog/geschaeftsprozessautomatisierung-mittelstand/</guid>

@@ -22,12 +22,14 @@ CalmOctopus trabaja con empresas de 50 a 999 personas en España. Empieza con un
 
 Tema: https://calmoctopus.com/blog/tema/cerebro-de-empresa/
 
+- [RAG (retrieval augmented generation): guía para empresas](https://calmoctopus.com/blog/rag-para-empresas/): Qué es la retrieval augmented generation, qué preguntas resuelve sobre tus documentos, sus riesgos y cómo evaluarla antes de abrirla a la plantilla.
 - [Knowledge graph para empresas: qué es y por dónde empezar](https://calmoctopus.com/blog/knowledge-graph-para-empresas/): Qué es un knowledge graph, cómo une Excel, ERP, correo y PDF de una empresa mediana sin migrar sistemas, y por dónde empezar.
 
 ### Datos fiables
 
 Tema: https://calmoctopus.com/blog/tema/datos/
 
+- [Gobierno del dato en empresas de 50 a 999 personas: guía](https://calmoctopus.com/blog/gobierno-del-dato-empresas-medianas/): Gobierno del dato para empresas medianas sin comité ni oficina del dato: quién decide cada cifra, qué regla la calcula y qué documento la respalda.
 - [Single source of truth: introduce cada cifra una sola vez](https://calmoctopus.com/blog/single-source-of-truth-introduce-cada-cifra-una-vez/): Qué es una single source of truth explicada como regla operativa: cada cifra se introduce una vez, se arrastra y enlaza a su documento. Guía para dirección.
 
 ### IA aplicada
@@ -58,8 +60,8 @@ Tema: https://calmoctopus.com/blog/tema/finanzas-y-reporting/
 
 Los artículos están traducidos al catalán, inglés, francés, alemán e italiano (cada uno enlaza a sus traducciones con hreflang).
 
-- [Català](https://calmoctopus.com/ca/blog/): 6 artículos. RSS: https://calmoctopus.com/ca/blog/rss.xml
-- [English](https://calmoctopus.com/en/blog/): 6 artículos. RSS: https://calmoctopus.com/en/blog/rss.xml
-- [Français](https://calmoctopus.com/fr/blog/): 6 artículos. RSS: https://calmoctopus.com/fr/blog/rss.xml
-- [Deutsch](https://calmoctopus.com/de/blog/): 6 artículos. RSS: https://calmoctopus.com/de/blog/rss.xml
-- [Italiano](https://calmoctopus.com/it/blog/): 6 artículos. RSS: https://calmoctopus.com/it/blog/rss.xml
+- [Català](https://calmoctopus.com/ca/blog/): 8 artículos. RSS: https://calmoctopus.com/ca/blog/rss.xml
+- [English](https://calmoctopus.com/en/blog/): 8 artículos. RSS: https://calmoctopus.com/en/blog/rss.xml
+- [Français](https://calmoctopus.com/fr/blog/): 8 artículos. RSS: https://calmoctopus.com/fr/blog/rss.xml
+- [Deutsch](https://calmoctopus.com/de/blog/): 8 artículos. RSS: https://calmoctopus.com/de/blog/rss.xml
+- [Italiano](https://calmoctopus.com/it/blog/): 8 artículos. RSS: https://calmoctopus.com/it/blog/rss.xml

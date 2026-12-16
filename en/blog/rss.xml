@@ -7,6 +7,24 @@
     <description>Processes, data and AI for companies with 50 to 999 employees.</description>
     <language>en-GB</language>
     <item>
+      <title>Data governance for companies of 50 to 999 people: a guide</title>
+      <link>https://calmoctopus.com/en/blog/data-governance-mid-sized-companies/</link>
+      <guid isPermaLink="true">https://calmoctopus.com/en/blog/data-governance-mid-sized-companies/</guid>
+      <pubDate>Wed, 16 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Data governance for mid-sized companies with no committee or data office: who decides each figure, which rule calculates it and which document backs it.</description>
+      <category>Reliable data</category>
+      <enclosure url="https://calmoctopus.com/blog/og/en/gobierno-del-dato-empresas-medianas.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Retrieval augmented generation (RAG): a guide for business</title>
+      <link>https://calmoctopus.com/en/blog/retrieval-augmented-generation-business/</link>
+      <guid isPermaLink="true">https://calmoctopus.com/en/blog/retrieval-augmented-generation-business/</guid>
+      <pubDate>Tue, 15 Dec 2026 07:00:00 GMT</pubDate>
+      <description>What retrieval augmented generation is, which questions it answers about your documents, its risks and how to test it before rolling it out to staff.</description>
+      <category>Company brain</category>
+      <enclosure url="https://calmoctopus.com/blog/og/en/rag-para-empresas.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
       <title>Business process automation: a phased method</title>
       <link>https://calmoctopus.com/en/blog/business-process-automation-mid-sized-companies/</link>
       <guid isPermaLink="true">https://calmoctopus.com/en/blog/business-process-automation-mid-sized-companies/</guid>

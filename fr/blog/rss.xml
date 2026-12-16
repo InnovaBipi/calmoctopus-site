@@ -7,6 +7,24 @@
     <description>Processus, données et IA pour les entreprises de 50 à 999 salariés.</description>
     <language>fr-FR</language>
     <item>
+      <title>Gouvernance des données en entreprise moyenne : le guide</title>
+      <link>https://calmoctopus.com/fr/blog/gouvernance-des-donnees-entreprise-moyenne/</link>
+      <guid isPermaLink="true">https://calmoctopus.com/fr/blog/gouvernance-des-donnees-entreprise-moyenne/</guid>
+      <pubDate>Wed, 16 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Gouvernance des données en entreprise moyenne, sans comité ni bureau des données : qui décide chaque chiffre, quelle règle le calcule et quel document le justifie.</description>
+      <category>Données fiables</category>
+      <enclosure url="https://calmoctopus.com/blog/og/fr/gobierno-del-dato-empresas-medianas.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>RAG (génération augmentée par récupération) en entreprise</title>
+      <link>https://calmoctopus.com/fr/blog/rag-generation-augmentee-entreprise/</link>
+      <guid isPermaLink="true">https://calmoctopus.com/fr/blog/rag-generation-augmentee-entreprise/</guid>
+      <pubDate>Tue, 15 Dec 2026 07:00:00 GMT</pubDate>
+      <description>La génération augmentée par récupération (RAG) : les questions qu'elle résout sur vos documents, ses risques et comment l'évaluer avant de l'ouvrir aux équipes.</description>
+      <category>Cerveau d'entreprise</category>
+      <enclosure url="https://calmoctopus.com/blog/og/fr/rag-para-empresas.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
       <title>Automatisation des processus métier : la méthode par étapes</title>
       <link>https://calmoctopus.com/fr/blog/automatisation-processus-metier-entreprise-moyenne/</link>
       <guid isPermaLink="true">https://calmoctopus.com/fr/blog/automatisation-processus-metier-entreprise-moyenne/</guid>

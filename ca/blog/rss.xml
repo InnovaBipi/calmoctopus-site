@@ -7,6 +7,24 @@
     <description>Processos, dades i IA per a empreses de 50 a 999 persones.</description>
     <language>ca-ES</language>
     <item>
+      <title>Governança de dades en empreses de 50 a 999 persones: guia</title>
+      <link>https://calmoctopus.com/ca/blog/governanca-de-dades-empreses-mitjanes/</link>
+      <guid isPermaLink="true">https://calmoctopus.com/ca/blog/governanca-de-dades-empreses-mitjanes/</guid>
+      <pubDate>Wed, 16 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Governança de dades per a empreses mitjanes sense comitè ni oficina de dades: qui decideix cada xifra, quina regla la calcula i quin document la recolza.</description>
+      <category>Dades fiables</category>
+      <enclosure url="https://calmoctopus.com/blog/og/ca/gobierno-del-dato-empresas-medianas.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>RAG (retrieval augmented generation): guia per a empreses</title>
+      <link>https://calmoctopus.com/ca/blog/rag-per-a-empreses/</link>
+      <guid isPermaLink="true">https://calmoctopus.com/ca/blog/rag-per-a-empreses/</guid>
+      <pubDate>Tue, 15 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Què és la retrieval augmented generation, quines preguntes resol sobre els teus documents, quins riscos té i com avaluar-la abans d'obrir-la a la plantilla.</description>
+      <category>Cervell d'empresa</category>
+      <enclosure url="https://calmoctopus.com/blog/og/ca/rag-para-empresas.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
       <title>Automatització de processos de negoci: mètode per fases</title>
       <link>https://calmoctopus.com/ca/blog/automatitzacio-processos-negoci-empresa-mitjana/</link>
       <guid isPermaLink="true">https://calmoctopus.com/ca/blog/automatitzacio-processos-negoci-empresa-mitjana/</guid>
