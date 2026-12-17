@@ -56,12 +56,18 @@ Tema: https://calmoctopus.com/blog/tema/finanzas-y-reporting/
 
 - [Reporting trimestral en capital privado: guía para gestoras](https://calmoctopus.com/blog/reporting-trimestral-capital-privado/): Reporting trimestral en capital privado: qué exige la ley en España, qué piden ILPA e IPEV y cómo pasar del pack de cada participada a la carta al inversor.
 
+### Ayudas y financiación
+
+Tema: https://calmoctopus.com/blog/tema/ayudas-y-financiacion/
+
+- [Ayudas a la transformación digital para empresas medianas](https://calmoctopus.com/blog/ayudas-transformacion-digital-empresas-medianas/): Ayudas a la transformación digital tras los Next Generation para empresas de 50 a 999 personas: qué queda abierto, para qué fase y qué hacer si no eres pyme.
+
 ## Blog en otros idiomas
 
 Los artículos están traducidos al catalán, inglés, francés, alemán e italiano (cada uno enlaza a sus traducciones con hreflang).
 
-- [Català](https://calmoctopus.com/ca/blog/): 8 artículos. RSS: https://calmoctopus.com/ca/blog/rss.xml
-- [English](https://calmoctopus.com/en/blog/): 8 artículos. RSS: https://calmoctopus.com/en/blog/rss.xml
-- [Français](https://calmoctopus.com/fr/blog/): 8 artículos. RSS: https://calmoctopus.com/fr/blog/rss.xml
-- [Deutsch](https://calmoctopus.com/de/blog/): 8 artículos. RSS: https://calmoctopus.com/de/blog/rss.xml
-- [Italiano](https://calmoctopus.com/it/blog/): 8 artículos. RSS: https://calmoctopus.com/it/blog/rss.xml
+- [Català](https://calmoctopus.com/ca/blog/): 9 artículos. RSS: https://calmoctopus.com/ca/blog/rss.xml
+- [English](https://calmoctopus.com/en/blog/): 9 artículos. RSS: https://calmoctopus.com/en/blog/rss.xml
+- [Français](https://calmoctopus.com/fr/blog/): 9 artículos. RSS: https://calmoctopus.com/fr/blog/rss.xml
+- [Deutsch](https://calmoctopus.com/de/blog/): 9 artículos. RSS: https://calmoctopus.com/de/blog/rss.xml
+- [Italiano](https://calmoctopus.com/it/blog/): 9 artículos. RSS: https://calmoctopus.com/it/blog/rss.xml
