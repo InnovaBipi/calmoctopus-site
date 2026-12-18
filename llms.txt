@@ -48,6 +48,7 @@ Tema: https://calmoctopus.com/blog/tema/procesos-y-automatizacion/
 
 Tema: https://calmoctopus.com/blog/tema/turnos-y-operaciones/
 
+- [Cuadrante de turnos: guía completa para empresas medianas](https://calmoctopus.com/blog/cuadrante-de-turnos/): Cómo hacer un cuadrante de turnos con varios centros: reglas legales y de convenio, plantilla de reglas, método paso a paso y cuándo dejar el Excel.
 - [Software de gestión de turnos: cómo elegirlo con tu convenio](https://calmoctopus.com/blog/software-gestion-turnos-como-elegir/): Cómo elegir software de gestión de turnos si tienes convenio y acuerdos propios: reglas, mínimos legales, preguntas al proveedor y prueba con tus datos.
 
 ### Finanzas y reporting
@@ -66,8 +67,8 @@ Tema: https://calmoctopus.com/blog/tema/ayudas-y-financiacion/
 
 Los artículos están traducidos al catalán, inglés, francés, alemán e italiano (cada uno enlaza a sus traducciones con hreflang).
 
-- [Català](https://calmoctopus.com/ca/blog/): 9 artículos. RSS: https://calmoctopus.com/ca/blog/rss.xml
-- [English](https://calmoctopus.com/en/blog/): 9 artículos. RSS: https://calmoctopus.com/en/blog/rss.xml
-- [Français](https://calmoctopus.com/fr/blog/): 9 artículos. RSS: https://calmoctopus.com/fr/blog/rss.xml
-- [Deutsch](https://calmoctopus.com/de/blog/): 9 artículos. RSS: https://calmoctopus.com/de/blog/rss.xml
-- [Italiano](https://calmoctopus.com/it/blog/): 9 artículos. RSS: https://calmoctopus.com/it/blog/rss.xml
+- [Català](https://calmoctopus.com/ca/blog/): 10 artículos. RSS: https://calmoctopus.com/ca/blog/rss.xml
+- [English](https://calmoctopus.com/en/blog/): 10 artículos. RSS: https://calmoctopus.com/en/blog/rss.xml
+- [Français](https://calmoctopus.com/fr/blog/): 10 artículos. RSS: https://calmoctopus.com/fr/blog/rss.xml
+- [Deutsch](https://calmoctopus.com/de/blog/): 10 artículos. RSS: https://calmoctopus.com/de/blog/rss.xml
+- [Italiano](https://calmoctopus.com/it/blog/): 10 artículos. RSS: https://calmoctopus.com/it/blog/rss.xml
