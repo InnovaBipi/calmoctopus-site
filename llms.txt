@@ -63,12 +63,18 @@ Tema: https://calmoctopus.com/blog/tema/ayudas-y-financiacion/
 
 - [Ayudas a la transformación digital para empresas medianas](https://calmoctopus.com/blog/ayudas-transformacion-digital-empresas-medianas/): Ayudas a la transformación digital tras los Next Generation para empresas de 50 a 999 personas: qué queda abierto, para qué fase y qué hacer si no eres pyme.
 
+### Adopción de IA
+
+Tema: https://calmoctopus.com/blog/tema/adopcion-de-ia/
+
+- [Adopción de IA en empresas medianas: guía para dirección](https://calmoctopus.com/blog/adopcion-ia-empresa-mediana/): Adopción de IA en empresas de 50 a 999 personas: datos oficiales, cómo elegir el primer proceso, quién decide, qué pide la ley y cómo medirlo.
+
 ## Blog en otros idiomas
 
 Los artículos están traducidos al catalán, inglés, francés, alemán e italiano (cada uno enlaza a sus traducciones con hreflang).
 
-- [Català](https://calmoctopus.com/ca/blog/): 10 artículos. RSS: https://calmoctopus.com/ca/blog/rss.xml
-- [English](https://calmoctopus.com/en/blog/): 10 artículos. RSS: https://calmoctopus.com/en/blog/rss.xml
-- [Français](https://calmoctopus.com/fr/blog/): 10 artículos. RSS: https://calmoctopus.com/fr/blog/rss.xml
-- [Deutsch](https://calmoctopus.com/de/blog/): 10 artículos. RSS: https://calmoctopus.com/de/blog/rss.xml
-- [Italiano](https://calmoctopus.com/it/blog/): 10 artículos. RSS: https://calmoctopus.com/it/blog/rss.xml
+- [Català](https://calmoctopus.com/ca/blog/): 11 artículos. RSS: https://calmoctopus.com/ca/blog/rss.xml
+- [English](https://calmoctopus.com/en/blog/): 11 artículos. RSS: https://calmoctopus.com/en/blog/rss.xml
+- [Français](https://calmoctopus.com/fr/blog/): 11 artículos. RSS: https://calmoctopus.com/fr/blog/rss.xml
+- [Deutsch](https://calmoctopus.com/de/blog/): 11 artículos. RSS: https://calmoctopus.com/de/blog/rss.xml
+- [Italiano](https://calmoctopus.com/it/blog/): 11 artículos. RSS: https://calmoctopus.com/it/blog/rss.xml
